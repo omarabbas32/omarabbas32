@@ -7,7 +7,7 @@ I build software for businesses that need to keep working when connectivity is u
 ## Software people use
 
 - **Five tutoring centers** bought annual subscriptions to my offline-first student management system. It syncs with a parent portal when connectivity returns.
-- I built backend APIs for **project management and time tracking**. I also shipped the first version of an attendance system for **80 employees across two branches** in **one month**. Automating imports from fingerprint scanners saved about **30 minutes of manual work per day**.
+- I built backend APIs for **project management, time tracking, and attendance**. I shipped the first version of the attendance module in **one month** for **80 employees across two branches**. Automating imports from fingerprint scanners saved about **30 minutes of manual work per day**.
 
 ## Featured projects
 
