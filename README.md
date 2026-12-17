@@ -1,6 +1,6 @@
 # Omar Abbas
 
-**Backend & AI Engineer · Egypt **
+**Backend & AI Engineer · Building SaaS products and AI-powered systems**
 
 I build software for businesses that need to keep working when connectivity is unreliable or data lives in several systems. At Antly, I work on a two-person engineering team building customer-facing AI agents. I implemented retrieval over each business’s data and connected Shopify, WooCommerce, SMS providers, Meta platforms and Google Sheets.
 
